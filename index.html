@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boxflix - Stream Movies & TV Shows</title>
+    <meta name="description" content="Your ultimate destination for streaming the best movies and TV shows. Unlimited entertainment, anytime, anywhere." />
+    <meta name="author" content="Boxflix" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#0b0b10" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Boxflix" />
+
+    <!-- Preload critical assets for faster loading -->
+    <link rel="preload" href="/src/assets/boxflix-logo.png" as="image" type="image/png" />
+    <link rel="preconnect" href="https://image.tmdb.org" crossorigin />
+    <link rel="preconnect" href="https://api.themoviedb.org" crossorigin />
+    <link rel="dns-prefetch" href="https://image.tmdb.org" />
+    <link rel="dns-prefetch" href="https://api.themoviedb.org" />
+
+    <meta property="og:title" content="Boxflix - Stream Movies & TV Shows" />
+    <meta property="og:description" content="Your ultimate destination for streaming the best movies and TV shows. Unlimited entertainment, anytime, anywhere." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://boxflix.cloud/" />
+    <meta property="og:image" content="https://boxflix.cloud/og-image.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Boxflix" />
+    <meta name="twitter:image" content="https://boxflix.cloud/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Boxflix",
+        "url": "https://boxflix.cloud/",
+        "logo": "https://boxflix.cloud/favicon.png"
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Boxflix",
+        "url": "https://boxflix.cloud/",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://boxflix.cloud/search?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

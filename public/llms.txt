@@ -1,0 +1,25 @@
+# Boxflix
+
+> Boxflix is a streaming platform for discovering and watching movies, TV shows, and anime, with personalized watchlists and watch history.
+
+## Pages
+
+- [Home](/): Trending movies, TV shows, and personalized recommendations.
+- [Movies](/movies): Browse popular, top-rated, and upcoming movies.
+- [TV Shows](/tv): Browse popular and trending TV series.
+- [Anime](/anime): Browse popular anime titles.
+- [Search](/search): Search movies, TV shows, and anime.
+
+## Company
+
+- [About](/about): About Boxflix.
+- [Careers](/careers): Open roles at Boxflix.
+- [Press](/press): Press releases and media resources.
+- [Contact](/contact): Get in touch with Boxflix.
+
+## Support
+
+- [Help Center](/help): Help articles and guides.
+- [FAQs](/faqs): Frequently asked questions.
+- [Terms of Use](/terms): Terms of service.
+- [Privacy Policy](/privacy): Privacy practices.

@@ -1,0 +1,10 @@
+project_id = "iotxtayseuixernhnuhh"
+
+[functions.tmdb-proxy]
+verify_jwt = false
+
+[functions.ai-recommendations]
+verify_jwt = true
+
+[functions.sitemap]
+verify_jwt = false
